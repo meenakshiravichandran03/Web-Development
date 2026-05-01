@@ -1,2 +1,2 @@
 # Web-Development
-web deevlppment with html ,css 
+web devlopment with html ,css 
